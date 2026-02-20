@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploads
+uploads/
+
+# Models
+model/
+*.h5
+*.hdf5
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
