@@ -98,6 +98,15 @@ I invite you to visit [waterfromsatellites.com](http://waterfromsatellites.com) 
 **Figure 9**: Sample Image to Test [waterfromsatellites.com](http://waterfromsatellites.com)
 
 
+
+## Notebooks
+
+⚠️ **Rendering Note**  
+If a notebook does not render on GitHub, please download it and run locally using Jupyter Notebook.
+
+
 ## References
 
 1. Cheng, Gong, Junwei Han, and Xiaoqiang Lu. “Remote Sensing Image Scene Classification: Benchmark and State of the Art.” Proceedings of the IEEE 105.10 (2017): 1865–1883. Crossref. Web.
+   
+
